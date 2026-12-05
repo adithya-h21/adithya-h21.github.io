@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Adithya Sharavana H – Back-End Java Developer</title>
+<meta name="description" content="Back-end Java developer building secure, high-throughput payment services and microservices in banking.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Serif:wght@500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f3f6f8;--surface:#ffffff;--ink:#12202b;--muted:#4d5f6e;--line:#d5dee5;--accent:#1f4e8c;--signal:#1f8a6e;--onaccent:#ffffff;
+  box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){--bg:#0e161d;--surface:#16212b;--ink:#e8eef3;--muted:#9fb0bd;--line:#26343f;--accent:#7fb0ee;--signal:#52c7a5;--onaccent:#0e161d}
+}
+:root[data-theme="dark"]{--bg:#0e161d;--surface:#16212b;--ink:#e8eef3;--muted:#9fb0bd;--line:#26343f;--accent:#7fb0ee;--signal:#52c7a5;--onaccent:#0e161d}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1rem/1.65 "IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif}
+a{color:var(--accent)}
+a:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:3px}
+.wrap{max-width:760px;margin:0 auto;padding:0 1.25rem}
+header.hero{padding:3.5rem 0 2rem}
+h1{font:600 clamp(2.1rem,7vw,3.2rem)/1.1 "IBM Plex Serif",Georgia,serif;margin:0 0 .5rem;letter-spacing:-.01em}
+.role{font-size:1.15rem;font-weight:500;color:var(--accent);margin:0 0 1rem}
+.lead{color:var(--muted);max-width:60ch;margin:0 0 1.5rem}
+.links{display:flex;flex-wrap:wrap;gap:.6rem}
+.btn{display:inline-block;padding:.6rem 1rem;border-radius:6px;border:1px solid var(--accent);text-decoration:none;font-weight:500}
+.btn.primary{background:var(--accent);color:var(--onaccent)}
+h2{font:600 1.5rem/1.2 "IBM Plex Serif",Georgia,serif;margin:0 0 1.25rem}
+section{padding:2rem 0;border-top:1px solid var(--line)}
+/* payment flow */
+.flow{list-style:none;margin:0;padding:0;display:grid;gap:.5rem}
+.flow li{background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--line);border-radius:6px;padding:.7rem .9rem;animation:hop 7.5s infinite}
+.flow b{display:block;font-weight:600}
+.flow span{color:var(--muted);font-size:.92rem}
+.flow li:nth-child(1){animation-delay:0s}.flow li:nth-child(2){animation-delay:1.5s}.flow li:nth-child(3){animation-delay:3s}.flow li:nth-child(4){animation-delay:4.5s}.flow li:nth-child(5){animation-delay:6s}
+@keyframes hop{0%,16%{border-left-color:var(--signal)}20%,100%{border-left-color:var(--line)}}
+@media (min-width:700px){.flow{grid-template-columns:repeat(5,1fr)}.flow li{border-left-width:1px;border-top:4px solid var(--line);animation-name:hopt}
+@keyframes hopt{0%,16%{border-top-color:var(--signal)}20%,100%{border-top-color:var(--line)}}}
+.note{color:var(--muted);font-size:.92rem;margin:.75rem 0 0}
+/* experience */
+.job{margin-bottom:2rem}
+.job:last-child{margin-bottom:0}
+.job h3{font-size:1.1rem;margin:0}
+.meta{color:var(--muted);font-size:.93rem;margin:.1rem 0 .6rem}
+.job ul{margin:0;padding-left:1.15rem}
+.job li{margin:.4rem 0;max-width:70ch}
+/* skills */
+dl{margin:0;display:grid;gap:.9rem}
+dt{font-weight:600}
+dd{margin:.15rem 0 0;color:var(--muted)}
+@media (min-width:700px){dl{grid-template-columns:200px 1fr}dd{margin:0}}
+.edu p{margin:0 0 .75rem}
+footer{padding:2rem 0 3rem;border-top:1px solid var(--line);color:var(--muted)}
+@media (prefers-reduced-motion:reduce){.flow li{animation:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="hero">
+  <h1>Adithya Sharavana H</h1>
+  <p class="role">Back-End Java Developer</p>
+  <p class="lead">I build secure, high-throughput REST APIs and microservices for banking and payments, with 3+ years of experience across Hong Kong, Vietnam, Bangladesh and India’s UPI ecosystem.</p>
+  <div class="links">
+    <a class="btn primary" href="mailto:adithyah13@gmail.com">Email me</a>
+    <a class="btn" href="https://www.linkedin.com/in/adithyah4683" rel="noopener">LinkedIn</a>
+  </div>
+</header>
+
+<section aria-labelledby="flow-h">
+  <h2 id="flow-h">The stack I work in</h2>
+  <ol class="flow">
+    <li><b>Request</b><span>Client or scheme message</span></li>
+    <li><b>API layer</b><span>Spring Security, OAuth2, JWT</span></li>
+    <li><b>Messaging</b><span>Kafka, Solace</span></li>
+    <li><b>Services</b><span>Java 17, Go, Hazelcast</span></li>
+    <li><b>Settlement</b><span>ISO 8583, UPI, IMPS, NEFT</span></li>
+  </ol>
+  <p class="note">A simplified view of how payment services fit together.</p>
+</section>
+
+<section aria-labelledby="exp-h">
+  <h2 id="exp-h">Experience</h2>
+  <div class="job">
+    <h3>Analyst, Development – Standard Chartered GBS India</h3>
+    <p class="meta">Nov 2025 – Present · Chennai · SCPay FAST team</p>
+    <ul>
+      <li>Develop and maintain back-end payment services for the Hong Kong market and contribute to other global markets.</li>
+      <li>Built event-driven services with Kafka on Java 17, containerised with Docker and deployed on Kubernetes (Helm) through Azure DevOps pipelines.</li>
+      <li>Secured services with Spring Security, OAuth2 and JWT, and applied design patterns for maintainable code.</li>
+      <li>Improved throughput by removing redundant processing and using Hazelcast caching with multithreading.</li>
+      <li>Contributed to a 20% reduction in production incidents through root-cause analysis (ELK, Grafana) and preventive fixes.</li>
+      <li>Took part in the framework upgrade for the Vietnam market.</li>
+      <li>Onboarding a new client for the Bangladesh market by migrating the product to Go.</li>
+      <li>Mentor a junior developer in Java and microservices.</li>
+    </ul>
+  </div>
+  <div class="job">
+    <h3>Software Engineer – Financial Software &amp; Systems</h3>
+    <p class="meta">Feb 2023 – Nov 2025 · Chennai · Mobile Banking and UPI products</p>
+    <ul>
+      <li>Developed the UPI Circle Delegate Payments module: trusted delegates with secure authentication, transaction limits and activity tracking.</li>
+      <li>Implemented international UPI QR scanning with secure NPCI integration for cross-border payments.</li>
+      <li>Delivered enrollment and inquiry APIs for two government insurance schemes with real-time vendor integration.</li>
+      <li>Implemented IMPS forwarding to a third-party vendor using GCM encryption, with a scheduler refreshing the vendor JWT every 10 hours.</li>
+      <li>Built a secure utility to decrypt credit card numbers and store them against customer IDs per bank requirements.</li>
+      <li>Built core banking features including CKYC and NEFT transaction inquiry, plus SMS and CBS proxies.</li>
+      <li>Resolved security vulnerabilities in mobile banking software and fixed transaction failures through log analysis.</li>
+    </ul>
+  </div>
+</section>
+
+<section aria-labelledby="skills-h">
+  <h2 id="skills-h">Skills</h2>
+  <dl>
+    <dt>Languages</dt><dd>Java 17 (Streams, multithreading, concurrency), Go, JavaScript</dd>
+    <dt>Frameworks</dt><dd>Spring Boot, Spring Security, Spring Data JPA, Hibernate, REST APIs, microservices, design patterns</dd>
+    <dt>Security and encryption</dt><dd>OAuth2, JWT, GCM encryption, encryption systems</dd>
+    <dt>Messaging and caching</dt><dd>Apache Kafka, Solace, Hazelcast</dd>
+    <dt>Cloud and DevOps</dt><dd>AWS, Docker, Kubernetes, Helm, Azure DevOps, Jenkins, GitLab CI/CD, GitHub Actions, Maven, Gradle, Git</dd>
+    <dt>Observability</dt><dd>ELK, Grafana</dd>
+    <dt>Databases</dt><dd>Oracle, MySQL, PostgreSQL</dd>
+    <dt>Payments</dt><dd>ISO 8583, reconciliation, UPI, IMPS, NEFT</dd>
+    <dt>Tools and testing</dt><dd>JUnit, Postman, Bruno, Swagger/OpenAPI, Jira, IntelliJ IDEA, Eclipse, VS Code, GitHub Copilot</dd>
+  </dl>
+</section>
+
+<section class="edu" aria-labelledby="edu-h">
+  <h2 id="edu-h">Education and certification</h2>
+  <p><b>Master of Computer Applications</b><br>Nitte Meenakshi Institute of Technology, Bengaluru · 2021 – 2023 · 8.6 CGPA</p>
+  <p><b>Bachelor of Computer Applications</b><br>Canara College, Mangaluru · 2018 – 2021 · 79.3%</p>
+  <p><b>GitHub Copilot Beginner to Pro – AI for Coding &amp; Development</b><br>Udemy · Jul 2026</p>
+  <p class="note">Languages spoken: English, Hindi, Malayalam, Kannada, Tamil, Tulu.</p>
+</section>
+
+<footer>
+  <p>Open to conversations about back-end and payments engineering. <a href="mailto:adithyah13@gmail.com">adithyah13@gmail.com</a> · <a href="https://www.linkedin.com/in/adithyah4683" rel="noopener">LinkedIn</a></p>
+</footer>
+</div>
+</body>
+</html>
